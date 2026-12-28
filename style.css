@@ -1,0 +1,235 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff3f8;
+    color: #713b59;
+    font-family: Tahoma, sans-serif;
+}
+
+.header {
+    min-height: 85px;
+    padding: 15px 5%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 15px #e9b9d2;
+}
+
+.logo {
+    color: #e65b9c;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    border-radius: 14px;
+    padding: 13px 20px;
+    background: #f8d5e7;
+    color: #873c66;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background: #e95d9e;
+    color: white;
+    outline: 3px solid #a83e76;
+}
+
+.profile {
+    font-size: 30px;
+}
+
+.welcome {
+    margin: 30px 5%;
+    padding: 55px 35px;
+    min-height: 220px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #f7b8d6, #d9b8f5);
+    display: flex;
+    align-items: center;
+}
+
+.welcome h1 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.welcome p,
+.welcome span {
+    font-size: 19px;
+}
+
+.library {
+    margin: 35px 5%;
+}
+
+.library h2 {
+    font-size: 27px;
+}
+
+.cartoon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+}
+
+.cartoon-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 15px #eac2d8;
+    transition: 0.2s;
+}
+
+.cartoon-card:focus {
+    outline: 4px solid #e65b9c;
+    transform: scale(1.03);
+}
+
+.cartoon-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: #f7d8e8;
+}
+
+.cartoon-card h3 {
+    padding: 0 15px;
+}
+
+.cartoon-card p {
+    padding: 0 15px 10px;
+    color: #a66c8b;
+}
+
+.player-section {
+    margin: 30px 5%;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-height: 65vh;
+    background: black;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f7d5e7;
+}
+
+#searchBox {
+    width: 100%;
+    padding: 18px;
+    border: 2px solid #f3bad5;
+    border-radius: 15px;
+    background: white;
+    color: #713b59;
+    font-size: 18px;
+    margin: 15px 0 20px;
+    outline: none;
+}
+
+#searchBox:focus {
+    border-color: #e65b9c;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.cartoon-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cartoon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px #dfa6c7;
+}
+
+/* TV Remote Focus */
+
+button:focus,
+input:focus,
+.cartoon-card:focus {
+    outline: 4px solid #e84393;
+    outline-offset: 5px;
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #f4a8d0;
+}
+
+.cartoon-card {
+    transition: 0.2s ease;
+}
+
+.player-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.player-buttons button {
+    background: #e65b9c;
+    color: white;
+    padding: 16px 25px;
+    font-size: 18px;
+}
+
+.player-buttons button:hover,
+.player-buttons button:focus {
+    background: #b83c79;
+}
+
+.player-section {
+    text-align: center;
+}
+
+.player-section video {
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+.favorites-menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.favorite-button {
+    margin: 0 15px 15px;
+    background: #ffe0ed;
+    color: #c43d7d;
+    font-weight: bold;
+}
+
+.favorite-button:focus {
+    background: #e65b9c;
+    color: white;
+}

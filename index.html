@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAYA | سایا</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🎀 SAYA</div>
+        <nav>
+            <button onclick="showHome()">خانه</button>
+            <button onclick="filterCartoons('همه')">همه کارتون‌ها</button>
+            <button onclick="filterCartoons('پرنسس‌ها')">پرنسس‌ها</button>
+            <button onclick="filterCartoons('ماجراجویی')">ماجراجویی</button>
+        </nav>
+        <div class="profile">🌸</div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <div>
+                <p>به دنیای جادویی خوش آمدی</p>
+                <h1>دنیای سایا ✨</h1>
+                <span>اینجا دنیایی پر از قصه و ماجراجویی است.</span>
+            </div>
+        </section>
+
+<section class="library">
+
+    <h2>🍓 دنیای کارتون‌های سایا</h2>
+
+    <input
+        type="text"
+        id="searchBox"
+        placeholder="نام کارتون مورد نظرت را جست‌وجو کن..."
+    >
+
+    <div class="categories">
+        <button onclick="filterCartoons('همه')">همه</button>
+        <button onclick="filterCartoons('پرنسس‌ها')">پرنسس‌ها</button>
+        <button onclick="filterCartoons('ماجراجویی')">ماجراجویی</button>
+        <button onclick="filterCartoons('کمدی')">کمدی</button>
+        <button onclick="filterCartoons('انیمیشن')">انیمیشن</button>
+    </div>
+
+    <div class="favorites-menu">
+    <button onclick="showFavorites()">❤️ علاقه‌مندی‌های من</button>
+    <button onclick="showHistory()">🕘 تاریخچه تماشا</button>
+    <button onclick="showHome()">🎀 همه کارتون‌ها</button>
+</div>
+
+<div id="cartoonList" class="cartoon-grid"></div>
+
+<section id="playerSection" class="player-section" hidden>
+
+    <h2 id="videoTitle">پخش کارتون</h2>
+
+    <video id="videoPlayer" controls playsinline></video>
+
+    <div class="player-buttons">
+        <button onclick="fullScreen()">⛶ تمام صفحه</button>
+        <button onclick="closePlayer()">✕ بستن پخش‌کننده</button>
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        SAYA 🎀 دنیای شیرین کارتون‌ها
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
